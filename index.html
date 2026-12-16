@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Declan Wilde — Web Development Portfolio</title>
+  <meta name="description" content="Declan Wilde's web development coursework and projects.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#home" aria-label="Declan Wilde home">DW<span>Declan Wilde</span></a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <p class="eyebrow">Full stack web development student</p>
+    <h1>Declan Wilde</h1>
+    <p class="intro">Building web applications through hands-on projects at Westcliff University.</p>
+    <a class="button" href="#work">Explore my work</a>
+  </section>
+  <section id="work" class="work">
+    <div class="section-title"><h2>Selected work</h2><p>Selected coursework and applications</p></div>
+    <article class="project">
+      <div class="project-preview"><img src="assets/shop-cart.png" alt="Shop to React shopping cart with product quantities and checkout" loading="lazy" width="1280" height="800"></div>
+      <div class="project-copy"><p class="eyebrow">React · Bootstrap · OAuth</p><h3>Shop to React</h3><p>A shopping-cart application with product details, quantity controls, and a checkout sign-in flow.</p><a href="https://github.com/Declan-101/m5-lab-assignment" target="_blank" rel="noopener noreferrer">View source code ↗</a><p class="project-status">Source code available on GitHub</p></div>
+    </article>
+    <article class="project">
+      <div class="project-preview"><img src="assets/drip-room.webp" alt="Drip Room digital wardrobe home screen with wardrobe and outfit builder navigation" loading="lazy"></div>
+      <div class="project-copy"><p class="eyebrow">React · Express · MongoDB · SASS</p><h3>Drip Room</h3><p>A full-stack digital wardrobe application for uploading clothing photos, filtering wardrobe items and building saved outfits. Secure accounts and MongoDB storage keep personal wardrobes available across devices.</p><a class="button" href="https://drip-room-declan.onrender.com" target="_blank" rel="noopener noreferrer">Open live app ↗</a><p><a href="https://www.figma.com/design/RjLFsuow1LYRWMBAQBbDFm" target="_blank" rel="noopener noreferrer">View the Figma prototype ↗</a></p><p><a href="https://github.com/Declan-101/drip-room" target="_blank" rel="noopener noreferrer">View source code ↗</a></p><p class="project-status">Deployed on Render. The free service may take a moment to wake up.</p></div>
+    </article>
+  </section>
+  <section id="about" class="about text-section"><h2>About me</h2><div><p>I’m Declan, a web development student at Westcliff University. This portfolio brings together my bootcamp projects as I learn to build interactive interfaces and connect them to APIs and databases.</p><p>My coursework includes React, Express, MongoDB, and responsive web design.</p></div></section>
+  <section id="resume" class="text-section"><h2>Resume</h2><div><p>Web development student at Westcliff University with hands-on coursework in React, Express, MongoDB and responsive web design.</p><p><strong>Technical skills:</strong> HTML, CSS, JavaScript, React, Bootstrap, SASS, Express and MongoDB.</p><a href="mailto:d.wilde.3507@westcliff.edu?subject=Resume%20request">Request my full resume ↗</a></div></section>
+  <section id="contact" class="text-section contact">
+    <div><h2>Get in touch</h2><a href="mailto:d.wilde.3507@westcliff.edu">d.wilde.3507@westcliff.edu</a><p>Find my projects on <a href="https://github.com/Declan-101" target="_blank" rel="noopener noreferrer">GitHub</a>.</p></div>
+    <form id="contact-form">
+      <label for="contact-name">Name</label><input id="contact-name" name="name" required autocomplete="name" maxlength="120">
+      <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" required autocomplete="email" maxlength="254">
+      <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required maxlength="4000"></textarea>
+      <button class="button" type="submit">Open email draft</button><p class="form-note" role="status" id="contact-status">This form opens a draft in your email app.</p>
+    </form>
+  </section>
+</main>
+<footer><span>Declan Wilde</span><span>Web Development Portfolio</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
